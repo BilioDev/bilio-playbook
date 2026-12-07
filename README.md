@@ -19,15 +19,16 @@ How Bilio's AI dev team builds software, from a client's need to production and 
 | `bilio-docs` | templates for every document, from needs to incident report | everyone who writes a document |
 | `bilio-intake` … `bilio-devops` | one detailed guide per role | that agent only |
 
-`agents/` holds what to paste into each agent's instructions, and its settings (model, reports to, skills).
+The repo is also a Paperclip **team package**: `TEAM.md`, `agents/<name>/AGENTS.md` and `.paperclip.yaml` describe the 9 agents under Intake, so Paperclip creates them in one import. `agents/README.md` explains each agent's settings; `agents/intake.md` holds Intake's instructions.
 
 ## Install
 
 1. Create the private repo `BilioDev/bilio-playbook` and push this folder.
 2. Paperclip → **Skills → Sources → Import from GitHub** → this repo → **Find skills** → select all → import.
    A private repo needs a GitHub connection in Paperclip: when GitHub asks which repositories, choose **Only select repositories → bilio-playbook**.
-3. Create the agents with `agents/README.md`.
-4. Then, in this order: the agents' GitHub bot account and forks, the staging pattern, the first trial.
+3. Paperclip → company settings → **Import** → this repo → keep "start imported agents paused" → if a skill already exists, skip it → attach the team under Intake.
+4. Paste `agents/intake.md` into Intake's instructions and attach `bilio-way` and `bilio-intake` to it.
+5. Then, in this order: the agents' GitHub bot account and forks, the staging pattern, the first trial.
 
 ## Change the playbook
 
