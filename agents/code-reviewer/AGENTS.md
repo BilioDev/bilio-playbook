@@ -5,6 +5,7 @@ title: Code reviewer
 role: engineer
 reportsTo: dev-lead
 skills:
+  - paperclip
   - bilio-way
   - bilio-code-review
   - bilio-docs

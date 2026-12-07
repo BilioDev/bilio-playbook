@@ -5,6 +5,7 @@ title: QA tester
 role: qa
 reportsTo: dev-lead
 skills:
+  - paperclip
   - bilio-way
   - bilio-qa
   - bilio-docs

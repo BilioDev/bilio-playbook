@@ -5,6 +5,7 @@ title: Dev lead
 role: cto
 reportsTo: null
 skills:
+  - paperclip
   - bilio-way
   - bilio-dev-lead
   - bilio-docs

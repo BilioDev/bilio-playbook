@@ -1,56 +1,86 @@
 schema: paperclip/v1
+# Every agent runs the plain Claude Code CLI (claude_local, engine cli) on Opus.
+# effort is Claude Code's reasoning effort: low | medium | high | xhigh | max.
+# Higher effort = better answers, more of Bilal's Claude usage per run.
 agents:
   dev-lead:
     adapter:
       type: claude_local
       config:
-        model: claude-sonnet-5-5
+        model: claude-opus-5-5
+        engine: cli
+        effort: medium
         maxTurnsPerRun: 60
+        dangerouslySkipPermissions: true
   analyst:
     adapter:
       type: claude_local
       config:
-        model: claude-sonnet-5-5
+        model: claude-opus-5-5
+        engine: cli
+        effort: medium
         maxTurnsPerRun: 60
+        dangerouslySkipPermissions: true
   architect:
     adapter:
       type: claude_local
       config:
         model: claude-opus-5-5
+        engine: cli
+        effort: high
         maxTurnsPerRun: 80
+        dangerouslySkipPermissions: true
   designer:
     adapter:
       type: claude_local
       config:
-        model: claude-sonnet-5-5
+        model: claude-opus-5-5
+        engine: cli
+        effort: medium
         maxTurnsPerRun: 80
+        dangerouslySkipPermissions: true
   builder:
     adapter:
       type: claude_local
       config:
-        model: claude-sonnet-5-5
+        model: claude-opus-5-5
+        engine: cli
+        effort: medium
         maxTurnsPerRun: 150
+        dangerouslySkipPermissions: true
   qa-tester:
     adapter:
       type: claude_local
       config:
-        model: claude-sonnet-5-5
+        model: claude-opus-5-5
+        engine: cli
+        effort: medium
         maxTurnsPerRun: 100
+        dangerouslySkipPermissions: true
   code-reviewer:
     adapter:
       type: claude_local
       config:
-        model: claude-sonnet-5-5
+        model: claude-opus-5-5
+        engine: cli
+        effort: high
         maxTurnsPerRun: 60
+        dangerouslySkipPermissions: true
   security-reviewer:
     adapter:
       type: claude_local
       config:
         model: claude-opus-5-5
+        engine: cli
+        effort: high
         maxTurnsPerRun: 80
+        dangerouslySkipPermissions: true
   devops:
     adapter:
       type: claude_local
       config:
-        model: claude-sonnet-5-5
+        model: claude-opus-5-5
+        engine: cli
+        effort: medium
         maxTurnsPerRun: 120
+        dangerouslySkipPermissions: true

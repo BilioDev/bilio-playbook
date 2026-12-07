@@ -5,6 +5,7 @@ title: Analyst
 role: pm
 reportsTo: dev-lead
 skills:
+  - paperclip
   - bilio-way
   - bilio-analyst
   - bilio-docs

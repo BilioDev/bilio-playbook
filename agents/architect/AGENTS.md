@@ -5,6 +5,7 @@ title: Architect
 role: engineer
 reportsTo: dev-lead
 skills:
+  - paperclip
   - bilio-way
   - bilio-architect
   - bilio-docs

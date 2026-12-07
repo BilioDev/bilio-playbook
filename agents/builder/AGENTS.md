@@ -5,6 +5,7 @@ title: Builder
 role: engineer
 reportsTo: dev-lead
 skills:
+  - paperclip
   - bilio-way
   - bilio-builder
   - bilio-docs

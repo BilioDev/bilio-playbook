@@ -5,6 +5,7 @@ title: Designer
 role: designer
 reportsTo: dev-lead
 skills:
+  - paperclip
   - bilio-way
   - bilio-designer
   - bilio-docs

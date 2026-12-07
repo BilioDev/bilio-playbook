@@ -5,6 +5,7 @@ title: Security reviewer
 role: security
 reportsTo: dev-lead
 skills:
+  - paperclip
   - bilio-way
   - bilio-security
   - bilio-docs

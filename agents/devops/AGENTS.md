@@ -5,6 +5,7 @@ title: DevOps
 role: devops
 reportsTo: dev-lead
 skills:
+  - paperclip
   - bilio-way
   - bilio-devops
   - bilio-docs
