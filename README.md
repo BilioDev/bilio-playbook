@@ -19,20 +19,20 @@ How Bilio's AI dev team builds software, from a client's need to production and 
 | `bilio-docs` | templates for every document, from needs to incident report | everyone who writes a document |
 | `bilio-intake` … `bilio-devops` | one detailed guide per role | that agent only |
 
-The repo is also a Paperclip **team package**: `TEAM.md`, `agents/<name>/AGENTS.md` and `.paperclip.yaml` describe the 9 agents under Intake, so Paperclip creates them in one import. `agents/README.md` explains each agent's settings; `agents/intake.md` holds Intake's instructions.
+The repo is also a Paperclip **company package**: `COMPANY.md`, `TEAM.md`, `agents/<name>/AGENTS.md` and `.paperclip.yaml` describe the 9 agents under Intake, so Paperclip creates them in one import. `agents/README.md` explains each agent's settings; `agents/intake.md` holds Intake's instructions.
 
 ## Install
 
 1. Create the private repo `BilioDev/bilio-playbook` and push this folder.
 2. Paperclip → **Skills → Sources → Import from GitHub** → this repo → **Find skills** → select all → import.
    A private repo needs a GitHub connection in Paperclip: when GitHub asks which repositories, choose **Only select repositories → bilio-playbook**.
-3. Paperclip → company settings → **Import** → this repo → keep "start imported agents paused" → if a skill already exists, skip it → attach the team under Intake.
+3. Paperclip → company settings → **Import** → this repo, target your existing company, collision strategy **Skip** (the skills already exist) → keep "start imported agents paused" → then set the Dev lead's "Reports to" to Intake.
 4. Paste `agents/intake.md` into Intake's instructions and attach `bilio-way` and `bilio-intake` to it.
 5. Then, in this order: the agents' GitHub bot account and forks, the staging pattern, the first trial.
 
 ## Change the playbook
 
-Edit, push, then Paperclip → **Skills → Sources** → refresh this source. Until you refresh, agents keep the version they had, so the team can't change its own rules.
+Edit and push. Paperclip updates skills from this repo by itself; **Skills → Sources → Refresh** forces it. Only you can push here and Paperclip only reads the repo, so the team can't change its own rules.
 
 ## What is enforced, and by what
 
